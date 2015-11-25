@@ -5,7 +5,7 @@ but currently supports only Soft Channel support and the motor controllers liste
 on the [motorRecord](http://htmlpreview.github.io/?https://github.com/epics-modules/motor/blob/master/documentation/motorRecord.html) page (shown below).
 
 ## Documentation
-* [main page](http://htmlpreview.github.io/?https://github.com/epics-modules/motor/blob/master/documentation/index.html)
+* [main page](http://htmlpreview.github.io/?https://github.com/epics-modules/motor/blob/master/documentation/motor.html)
 * [README](https://github.com/epics-modules/motor/blob/master/README)
 * [motorDeviceDriver](http://htmlpreview.github.io/?https://github.com/epics-modules/motor/blob/master/documentation/motorDeviceDriver.html)
 * [motorRecord](http://htmlpreview.github.io/?https://github.com/epics-modules/motor/blob/master/documentation/motorRecord.html)
