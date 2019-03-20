@@ -1,0 +1,13 @@
+Documentation of the general approach to splitting the motor module into a core motor repo and many vendor driver repos.
+
+# Procedure
+1. Make a dated tag & legacy branch in ``epics-modules/motor``
+1. Make the changes to motor to allow submodules to be added to it
+1. Follow the detailed procedure to create a ``motorVendor`` module
+1. Push the ``motorVendor`` module to ``epics-motor/motorVendor``
+1. Add the ``motorVendor`` repo to ``epics-modules/motor`` as a submodule
+1. Remove ``motorVendor`` files from ``epics-modules/motor``
+1. Repeat steps 3-6 for each vendor directory in ``motor/motorApp``
+1. Create 1.0 release of each driver module
+1. Create 7.0 release of motor, containing 1.0 release of each driver module
+1. [Optional] Move motor from ``epics-modules`` to ``epics-motor``
