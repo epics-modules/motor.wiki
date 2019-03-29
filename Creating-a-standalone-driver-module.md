@@ -27,16 +27,12 @@ Documentation of the specific approach to creating a standalone driver module.  
     Receiving objects: 100% (16301/16301), 5.89 MiB | 0 bytes/s, done.
     Resolving deltas: 100% (12330/12330), done.
     Checking out files: 100% (853/853), done.
-    [~/epics/motor-split/Newport]$ cd motorNewport1/
-    [~/epics/motor-split/Newport/motorNewport1]$
     ```
 
 1. Figure out the egrep pattern for the files that should be retained
 
     ```
-    Run this command with different patterns in the quotes to see which files will be retained:
-    $ git ls-files | egrep "<pattern>"
-    These are the files that were retained for motorNewport:
+    [~/epics/motor-split/Newport]$ cd motorNewport1/
     [~/epics/motor-split/Newport/motorNewport1]$ git ls-files | egrep "(XPS|xps|HXP|hxp|AG_|CONEX|SMC100|NewportSrc|Newport_|gitattributes|gitignore)"
     .gitattributes
     .gitignore
@@ -204,13 +200,12 @@ Documentation of the specific approach to creating a standalone driver module.  
     Rewrite f6e9f2620981aecd4e4793d56bbdf858dcb28a21 (2743/2778)error: duplicate parent a455255b50000416fb92e1eb9e98ec7d84a76976 ignored
     Rewrite 5cebc48ba84b77ed3ca470a5e0d3f4e32de9ca0e (2778/2778)
     Ref 'refs/heads/master' was rewritten
-    [~/epics/motor-split/Newport/motorNewport1]$
+    [~/epics/motor-split/Newport/motorNewport1]$ cd ../
     ```
 
 1. Create a new clone
 
     ```
-    [~/epics/motor-split/Newport/motorNewport1]$ cd ../
     [~/epics/motor-split/Newport]$ git clone file://motorNewport1 motorNewport2
     Cloning into 'motorNewport2'...
     remote: Counting objects: 18357, done.
@@ -218,31 +213,234 @@ Documentation of the specific approach to creating a standalone driver module.  
     remote: Total 18357 (delta 12747), reused 15990 (delta 12317)
     Receiving objects: 100% (18357/18357), 6.06 MiB | 1.44 MiB/s, done.
     Resolving deltas: 100% (12747/12747), done.
-    [~/epics/motor-split/Newport]$ cd motorNewport2/
     ```
 
 1. Remove the empty merge commits (the 'duplicate parent' commits from the previous filter-branch command)
 
     ```
+    [~/epics/motor-split/Newport]$ cd motorNewport2/
     [~/epics/motor-split/Newport/motorNewport2]$ git filter-branch --prune-empty --parent-filter 'sed "s/-p //g" | xargs -r git show-branch --independent | sed "s/\</-p /g"'
     Rewrite 28aeff5d88fe103bb50c3d60b633ab7392fd2a19 (696/696)
     Ref 'refs/heads/master' was rewritten
-    [~/epics/motor-split/Newport/motorNewport2]$ 
     [~/epics/motor-split/Newport/motorNewport2]$ cd ../
+    ```
+
+1. Make the example application and IOC
+
+    ```
+    [~/epics/motor-split/Newport]$ mkdir motorNewportBlank
+    [~/epics/motor-split/Newport]$ cd motorNewportBlank/
+    [~/epics/motor-split/Newport/motorNewportBlank]$ /APSshare/epics/base-3.15.6/bin/linux-x86_64/makeBaseApp.pl -t support newport
+    [~/epics/motor-split/Newport/motorNewportBlank]$ ls -l
+    total 12
+    drwxrwxr-x 2 kpetersn aesbc 4096 Mar 19 16:31 configure
+    -rw-rw-r-- 1 kpetersn aesbc  900 Mar 19 16:31 Makefile
+    drwxrwxr-x 4 kpetersn aesbc 4096 Mar 19 16:31 newportApp
+    [~/epics/motor-split/Newport/motorNewportBlank]$ mkdir -p iocs/newportIOC
+    [~/epics/motor-split/Newport/motorNewportBlank]$ cd iocs/newportIOC/
+    [~/epics/motor-split/Newport/motorNewportBlank/iocs/newportIOC]$ /APSshare/epics/base-3.15.6/bin/linux-x86_64/makeBaseApp.pl -t ioc newport
+    [~/epics/motor-split/Newport/motorNewportBlank/iocs/newportIOC]$ /APSshare/epics/base-3.15.6/bin/linux-x86_64/makeBaseApp.pl -i -t ioc Newport
+    The following target architectures are available in base:
+        linux-x86_64
+        vxWorks-ppc32sf-debug
+        vxWorks-ppc32-debug
+        vxWorks-ppc32sf
+        vxWorks-ppc32
+        linux-x86_64-debug
+        linux-x86
+        linux-arm
+        rhel6-x86_64
+        rhel6-x86_64-debug
+        windows-x64-static
+        win32-x86-static
+    What architecture do you want to use? linux-x86_64
+    The following applications are available:
+        newport
+    What application should the IOC(s) boot?
+    The default uses the IOC's name, even if not listed above.
+    Application name? newport
+    
+    [~/epics/motor-split/Newport/motorNewportBlank/iocs/newportIOC]$ cd ../../
+    [~/epics/motor-split/Newport/motorNewportBlank]$ find .
+    .
+    ./configure
+    ./configure/CONFIG
+    ./configure/CONFIG_SITE
+    ./configure/Makefile
+    ./configure/RELEASE
+    ./configure/RULES
+    ./configure/RULES.ioc
+    ./configure/RULES_DIRS
+    ./configure/RULES_TOP
+    ./Makefile
+    ./newportApp
+    ./newportApp/Makefile
+    ./newportApp/src
+    ./newportApp/src/Makefile
+    ./newportApp/src/newport.dbd
+    ./newportApp/Db
+    ./newportApp/Db/Makefile
+    ./iocs
+    ./iocs/newportIOC
+    ./iocs/newportIOC/configure
+    ./iocs/newportIOC/configure/CONFIG
+    ./iocs/newportIOC/configure/CONFIG_SITE
+    ./iocs/newportIOC/configure/Makefile
+    ./iocs/newportIOC/configure/RELEASE
+    ./iocs/newportIOC/configure/RULES
+    ./iocs/newportIOC/configure/RULES.ioc
+    ./iocs/newportIOC/configure/RULES_DIRS
+    ./iocs/newportIOC/configure/RULES_TOP
+    ./iocs/newportIOC/Makefile
+    ./iocs/newportIOC/newportApp
+    ./iocs/newportIOC/newportApp/Makefile
+    ./iocs/newportIOC/newportApp/src
+    ./iocs/newportIOC/newportApp/src/Makefile
+    ./iocs/newportIOC/newportApp/src/newportMain.cpp
+    ./iocs/newportIOC/newportApp/Db
+    ./iocs/newportIOC/newportApp/Db/Makefile
+    ./iocs/newportIOC/iocBoot
+    ./iocs/newportIOC/iocBoot/Makefile
+    ./iocs/newportIOC/iocBoot/iocNewport
+    ./iocs/newportIOC/iocBoot/iocNewport/Makefile
+    ./iocs/newportIOC/iocBoot/iocNewport/st.cmd
+    [~/epics/motor-split/Newport/motorNewportBlank]$ cd ../
+    ```
+
+1. Create a new clone
+
+    ```
+    [~/epics/motor-split/Newport]$ git clone file://motorNewport2 motorNewport3
+    Cloning into 'motorNewport3'...
+    remote: Counting objects: 18290, done.
+    remote: Compressing objects: 100% (5219/5219), done.
+    remote: Total 18290 (delta 12739), reused 18255 (delta 12728)
+    Receiving objects: 100% (18290/18290), 6.05 MiB | 0 bytes/s, done.
+    Resolving deltas: 100% (12739/12739), done.
+    ```
+
+1. Rename App & src directories
+
+    ```
+    [~/epics/motor-split/Newport]$ cd motorNewport3
+    [~/epics/motor-split/Newport/motorNewport3]$ git filter-branch --tree-filter 'test -d motorApp/NewportSrc && mv motorApp/NewportSrc motorApp/src && mv motorApp newportApp || echo " Nothing to do"' HEAD
+    Rewrite e820cf991f0a72e970cee529529b98fab94703b4 (1/629) Nothing to do
+    Rewrite c890eb62a16ffe766c5fafb3443eb25060a099de (629/629)
+    Ref 'refs/heads/master' was rewritten
+    [~/epics/motor-split/Newport/motorNewport3]$ cd ../
+    ```
+
+1. Create a new clone
+
+    ```
+    [~/epics/motor-split/Newport]$ git clone file://motorNewport3 motorNewport4
+    Cloning into 'motorNewport4'...
+    remote: Counting objects: 18290, done.
+    remote: Compressing objects: 100% (5539/5539), done.
+    remote: Total 18290 (delta 12722), reused 16178 (delta 12408)
+    Receiving objects: 100% (18290/18290), 6.04 MiB | 324.00 KiB/s, done.
+    Resolving deltas: 100% (12722/12722), done.
+    ```
+
+1. Rename iocBoot directories
+
+    ```
+    [~/epics/motor-split/Newport]$ cd motorNewport4/
+    [~/epics/motor-split/Newport/motorNewport4]$ git filter-branch --tree-filter 'test -d iocBoot/iocWithAsyn && mv iocBoot/iocWithAsyn iocBoot/iocNewport && mkdir -p iocs/newportIOC && mv iocBoot iocs/newportIOC || echo " Nothing to do"' HEAD
+    Rewrite e820cf991f0a72e970cee529529b98fab94703b4 (1/629) Nothing to do
+    <removed 131 lines>
+    Rewrite 283468f9ddab4d50534acced680fd1b9f1487a8c (133/629) Nothing to do
+    Rewrite 8c9906b4bd5907d6fdfa64cc9215c8d3a5d9e77e (629/629)
+    Ref 'refs/heads/master' was rewritten
+    [~/epics/motor-split/Newport/motorNewport4]$ cd ../
+    ```
+
+1. Create a new clone
+
+    ```
+    [~/epics/motor-split/Newport]$ git clone file://motorNewport4 motorNewport5
+    Cloning into 'motorNewport5'...
+    remote: Counting objects: 18380, done.
+    remote: Compressing objects: 100% (5465/5465), done.
+    remote: Total 18380 (delta 12722), reused 17041 (delta 12482)
+    Receiving objects: 100% (18380/18380), 6.05 MiB | 378.00 KiB/s, done.
+    Resolving deltas: 100% (12722/12722), done.
     [~/epics/motor-split/Newport]$ 
     ```
 
-1. IAMHERE
+1. Copy the blank App & IOC files (DO NOT overwrite any files in the src dir; remove files that were added to src dir)
 
     ```
-    $ 
-    $ 
-    $ 
-    $ 
-    $ 
-    $ 
-    $ 
-    $ 
-    $ 
-    $ 
+    [~/epics/motor-split/Newport]$ cp -riT motorNewportBlank motorNewport5
+    cp: overwrite ‘motorNewport5/newportApp/src/Makefile’? n
+    [~/epics/motor-split/Newport]$ rm motorNewport5/newportApp/src/newport.dbd
+    ```
+
+1. Commit the makeBaseApp files
+
+    ```
+    [~/epics/motor-split/Newport]$ cd motorNewport5/
+    [~/epics/motor-split/Newport/motorNewport5]$ git add Makefile configure/ iocs/newportIOC/Makefile iocs/newportIOC/configure/ iocs/newportIOC/iocBoot/Makefile iocs/newportIOC/iocBoot/iocNewport/Makefile iocs/newportIOC/iocBoot/iocNewport/st.cmd iocs/newportIOC/newportApp/ newportApp/Db/Makefile newportApp/Makefile
+    [~/epics/motor-split/Newport/motorNewport5]$ git commit -m "Added files from makeBaseApp"
+    [master d38b1a1]$ Added files from makeBaseApp
+     27 files changed, 490 insertions(+)
+     create mode 100644 Makefile
+     create mode 100644 configure/CONFIG
+     create mode 100644 configure/CONFIG_SITE
+     create mode 100644 configure/Makefile
+     create mode 100644 configure/RELEASE
+     create mode 100644 configure/RULES
+     create mode 100644 configure/RULES.ioc
+     create mode 100644 configure/RULES_DIRS
+     create mode 100644 configure/RULES_TOP
+     create mode 100644 iocs/newportIOC/Makefile
+     create mode 100644 iocs/newportIOC/configure/CONFIG
+     create mode 100644 iocs/newportIOC/configure/CONFIG_SITE
+     create mode 100644 iocs/newportIOC/configure/Makefile
+     create mode 100644 iocs/newportIOC/configure/RELEASE
+     create mode 100644 iocs/newportIOC/configure/RULES
+     create mode 100644 iocs/newportIOC/configure/RULES.ioc
+     create mode 100644 iocs/newportIOC/configure/RULES_DIRS
+     create mode 100644 iocs/newportIOC/configure/RULES_TOP
+     create mode 100644 iocs/newportIOC/iocBoot/Makefile
+     create mode 100644 iocs/newportIOC/iocBoot/iocNewport/Makefile
+     create mode 100644 iocs/newportIOC/iocBoot/iocNewport/st.cmd
+     create mode 100644 iocs/newportIOC/newportApp/Db/Makefile
+     create mode 100644 iocs/newportIOC/newportApp/Makefile
+     create mode 100644 iocs/newportIOC/newportApp/src/Makefile
+     create mode 100644 iocs/newportIOC/newportApp/src/newportMain.cpp
+     create mode 100644 newportApp/Db/Makefile
+     create mode 100644 newportApp/Makefile
+    [~/epics/motor-split/Newport/motorNewport5]$ git status
+    # On branch master
+    # Your branch is ahead of 'origin/master' by 1 commit.
+    #   (use "git push" to publish your local commits)
+    #
+    nothing to commit, working directory clean
+    ```
+
+1. Create an empty github repo
+
+1. Push the code to github
+
+    ```
+    [~/epics/motor-split/Newport/motorNewport5]$ git remote -v
+    origin	file://motorNewport4 (fetch)
+    origin	file://motorNewport4 (push)
+    [~/epics/motor-split/Newport/motorNewport5]$ git remote rm origin
+    [~/epics/motor-split/Newport/motorNewport5]$ git remote add origin git@github.com:kmpeters/motorNewport.git
+    [~/epics/motor-split/Newport/motorNewport5]$ git remote -v
+    origin	git@github.com:kmpeters/motorNewport.git (fetch)
+    origin	git@github.com:kmpeters/motorNewport.git (push)
+    [kmp-linux2 ~/epics/motor-split/Newport/motorNewport5]$ git push -u origin master
+    X11 forwarding request failed on channel 0
+    Counting objects: 3651, done.
+    Delta compression using up to 8 threads.
+    Compressing objects: 100% (1810/1810), done.
+    Writing objects: 100% (3651/3651), 907.40 KiB | 0 bytes/s, done.
+    Total 3651 (delta 1488), reused 3535 (delta 1427)
+    remote: Resolving deltas: 100% (1488/1488), done.
+    To git@github.com:kmpeters/motorNewport.git
+     * [new branch]      master -> master
+    Branch master set up to track remote branch master from origin.
     ```
