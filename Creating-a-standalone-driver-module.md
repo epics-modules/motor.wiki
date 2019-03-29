@@ -432,7 +432,7 @@ Documentation of the specific approach to creating a standalone driver module.  
     [~/epics/motor-split/Newport/motorNewport5]$ git remote -v
     origin	git@github.com:kmpeters/motorNewport.git (fetch)
     origin	git@github.com:kmpeters/motorNewport.git (push)
-    [kmp-linux2 ~/epics/motor-split/Newport/motorNewport5]$ git push -u origin master
+    [~/epics/motor-split/Newport/motorNewport5]$ git push -u origin master
     X11 forwarding request failed on channel 0
     Counting objects: 3651, done.
     Delta compression using up to 8 threads.
@@ -443,4 +443,36 @@ Documentation of the specific approach to creating a standalone driver module.  
     To git@github.com:kmpeters/motorNewport.git
      * [new branch]      master -> master
     Branch master set up to track remote branch master from origin.
+    ```
+
+1. Applied patch to .gitignore, Makefiles, RELEASE and CONFIG_SITE files so that the module can be built inside of motor (NOTE: you'll probably also need to replace the username and path to BASE in the patch file)
+
+    ```
+    [~/epics/motor-split/Newport/motorNewport5]$ wget https://raw.githubusercontent.com/kmpeters/motor/273fd9f419d87e91b8d607a5c1b2d82f041e4843/modules/generalMod.patch
+    [~/epics/motor-split/Newport/motorNewport5]$ sed -e 's/vendor/newport/g' -e 's/Vendor/Newport/g' -e 's/VENDOR/NEWPORT/g' generalMod.patch > newportMod.patch
+    [~/epics/motor-split/Newport/motorNewport5]$ git apply newportMod.patch 
+    ../newportMod.patch:138: new blank line at EOF.
+    +
+    ../newportMod.patch:167: new blank line at EOF.
+    +
+    warning: 2 lines add whitespace errors.
+    [~/epics/motor-split/Newport/motorNewport5]$ git add .gitignore Makefile configure/RELEASE iocs/newportIOC/configure/CONFIG_SITE iocs/newportIOC/configure/RELEASE iocs/newportIOC/iocBoot/iocNewport/st.cmd iocs/newportIOC/newportApp/src/Makefile iocs/Makefile
+    [~/epics/motor-split/Newport/motorNewport5]$ find . -name "*.local" -exec git add -f {} \;
+    [~/epics/motor-split/Newport/motorNewport5]$ git commit -m "Applied patch to update .gitignore, Makefiles, RELEASE and CONFIG_SITE files"
+    ```
+
+1. Build the module
+
+1. Build the IOC
+
+1. Correct IOC's src/Makefile if it fails to properly include the Newport support
+
+1. Correct the iocNewport examples so they can be used with the IOC rather than with the example app from the motor module.
+
+1. Commit all the manual changes
+
+1. Push all the changes to github
+
+    ```
+    [~/epics/motor-split/Newport/motorNewport5]$ git push
     ```
