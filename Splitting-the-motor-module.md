@@ -1,7 +1,14 @@
 Documentation of the general approach to splitting the motor module into a core motor repo and many vendor driver repos.
 
 # Status
-1. Testing **[In Progress]**
+1. <details><summary>Testing <b>[In Progress]</b></summary>
+    <br>The motor branch used for testing is not intended to be merged into the master branch:<br>
+    [[https://github.com/kmpeters/motor/tree/motor-split-testing]]<br>
+    <br>The first attempt at a motorOms module:<br>
+    [[https://github.com/kmpeters/motorOms]]<br>
+    <br>The first attempt at a motorNewport module:<br>
+    [[https://github.com/kmpeters/motorNewport]]<br>
+    </details>
 
 # Procedure
 1. Make a dated tag & legacy branch in ``epics-modules/motor``
