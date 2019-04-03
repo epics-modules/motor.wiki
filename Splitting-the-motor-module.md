@@ -13,8 +13,10 @@ Documentation of the general approach to splitting the motor module into a core 
     <br>The stand-alone repo for Newport support can be found here:<br>
     [[https://github.com/epics-motor/motorNewport]]<br>
     </details>
-1. <details><summary>OMS support <b>[In progress]</b></summary></details
-
+1. <details><summary>OMS support <b>[Completed]</b></summary>
+    <br>The stand-alone repo for OMS support can be found here:<br>
+    [[https://github.com/epics-motor/motorOms]]<br>
+    </details>
 
 # Procedure
 1. Make a dated tag & legacy branch in ``epics-modules/motor``
