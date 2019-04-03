@@ -1,4 +1,4 @@
-Documentation of the specific approach to creating a standalone driver module.  The procedure for creating motorNewport is expected to be more
+Documentation of the specific approach to creating a standalone driver module.  The procedure for creating motorNewport is expected to be more complicated than most other motor drivers.
 
 # Procedure
 
