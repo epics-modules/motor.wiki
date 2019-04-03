@@ -1,7 +1,7 @@
 Documentation of the general approach to splitting the motor module into a core motor repo and many vendor driver repos.
 
 # Status
-1. <details><summary>Testing <b>[In Progress]</b></summary>
+1. <details><summary>Testing <b>[Completed]</b></summary>
     <br>The motor branch used for testing is not intended to be merged into the master branch:<br>
     [[https://github.com/kmpeters/motor/tree/motor-split-testing]]<br>
     <br>The first attempt at a motorOms module:<br>
@@ -9,6 +9,12 @@ Documentation of the general approach to splitting the motor module into a core 
     <br>The first attempt at a motorNewport module:<br>
     [[https://github.com/kmpeters/motorNewport]]<br>
     </details>
+1. <details><summary>Newport support <b>[Completed]</b></summary>
+    <br>The stand-alone repo for Newport support can be found here:<br>
+    [[https://github.com/epics-motor/motorNewport]]<br>
+    </details>
+1. <details><summary>OMS support <b>[In progress]</b></summary></details
+
 
 # Procedure
 1. Make a dated tag & legacy branch in ``epics-modules/motor``
