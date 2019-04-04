@@ -33,7 +33,10 @@ Documentation of the general approach to splitting the motor module into a core 
     <br>The stand-alone repo for Faulhaber support can be found here:<br>
     [[https://github.com/epics-motor/motorFaulhaber]]<br>
     </details>
-1. Hytec support <b>[In progress]</b>
+1. <details><summary>Hytec support <b>[Completed]</b></summary>
+    <br>The stand-alone repo for Hytec support can be found here:<br>
+    [[https://github.com/epics-motor/motorHytec]]<br>
+    </details>
 
 # Procedure
 1. Make a dated tag & legacy branch in ``epics-modules/motor``
