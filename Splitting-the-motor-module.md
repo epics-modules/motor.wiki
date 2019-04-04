@@ -29,7 +29,10 @@ Documentation of the general approach to splitting the motor module into a core 
     <br>The stand-alone repo for DeltaTau support can be found here:<br>
     [[https://github.com/epics-motor/motorDeltaTau]]<br>
     </details>
-1. Faulhaber support <b>[In progress]</b>
+1. <details><summary>Faulhaber support <b>[Completed]</b></summary>
+    <br>The stand-alone repo for Faulhaber support can be found here:<br>
+    [[https://github.com/epics-motor/motorFaulhaber]]<br>
+    </details>
 1. Hytec support <b>[In progress]</b>
 
 # Procedure
