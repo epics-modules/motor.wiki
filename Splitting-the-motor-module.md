@@ -25,7 +25,10 @@ Documentation of the general approach to splitting the motor module into a core 
     <br>The stand-alone repo for Attocube support can be found here:<br>
     [[https://github.com/epics-motor/motorAttocube]]<br>
     </details>
-1. DeltaTau support <b>[In progress]</b>
+1. <details><summary>DeltaTau support <b>[Completed]</b></summary>
+    <br>The stand-alone repo for DeltaTau support can be found here:<br>
+    [[https://github.com/epics-motor/motorDeltaTau]]<br>
+    </details>
 1. Faulhaber support <b>[In progress]</b>
 1. Hytec support <b>[In progress]</b>
 
