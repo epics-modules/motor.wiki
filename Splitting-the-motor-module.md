@@ -17,6 +17,14 @@ Documentation of the general approach to splitting the motor module into a core 
     <br>The stand-alone repo for OMS support can be found here:<br>
     [[https://github.com/epics-motor/motorOms]]<br>
     </details>
+1. <details><summary>AcsTech80 support <b>[Completed]</b></summary>
+    <br>The stand-alone repo for AcsTech80 support can be found here:<br>
+    [[https://github.com/epics-motor/motorAcsTech80]]<br>
+    </details>
+1. Attocube support <b>[In progress]</b>
+1. DeltaTau support <b>[In progress]</b>
+1. Faulhaber support <b>[In progress]</b>
+1. Hytec support <b>[In progress]</b>
 
 # Procedure
 1. Make a dated tag & legacy branch in ``epics-modules/motor``
