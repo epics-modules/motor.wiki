@@ -37,6 +37,11 @@ Documentation of the general approach to splitting the motor module into a core 
     <br>The stand-alone repo for Hytec support can be found here:<br>
     [[https://github.com/epics-motor/motorHytec]]<br>
     </details>
+1. Kohzu support <b>[In progress]</b>
+1. Mclennan support <b>[In progress]</b>
+1. MicroMo support <b>[In progress]</b>
+1. NPoint support <b>[In progress]</b>
+1. Oriel support <b>[In progress]</b>
 
 # Procedure
 1. Make a dated tag & legacy branch in ``epics-modules/motor``
