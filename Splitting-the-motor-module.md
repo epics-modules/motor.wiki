@@ -53,7 +53,10 @@ Documentation of the general approach to splitting the motor module into a core 
     <br>The stand-alone repo for NPoint support can be found here:<br>
     [[https://github.com/epics-motor/motorNPoint]]<br>
     </details>
-1. Oriel support <b>[In progress]</b>
+1. <details><summary>Oriel support <b>[Completed]</b></summary>
+    <br>The stand-alone repo for Oriel support can be found here:<br>
+    [[https://github.com/epics-motor/motorOriel]]<br>
+    </details>
 
 # Procedure
 1. Make a dated tag & legacy branch in ``epics-modules/motor``
