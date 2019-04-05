@@ -49,7 +49,10 @@ Documentation of the general approach to splitting the motor module into a core 
     <br>The stand-alone repo for MicroMo support can be found here:<br>
     [[https://github.com/epics-motor/motorMicroMo]]<br>
     </details>
-1. NPoint support <b>[In progress]</b>
+1. <details><summary>NPoint support <b>[Completed]</b></summary>
+    <br>The stand-alone repo for NPoint support can be found here:<br>
+    [[https://github.com/epics-motor/motorNPoint]]<br>
+    </details>
 1. Oriel support <b>[In progress]</b>
 
 # Procedure
