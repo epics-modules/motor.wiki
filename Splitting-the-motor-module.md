@@ -41,7 +41,10 @@ Documentation of the general approach to splitting the motor module into a core 
     <br>The stand-alone repo for Kohzu support can be found here:<br>
     [[https://github.com/epics-motor/motorKohzu]]<br>
     </details>
-1. Mclennan support <b>[In progress]</b>
+1. <details><summary>Mclennan support <b>[Completed]</b></summary>
+    <br>The stand-alone repo for Mclennan support can be found here:<br>
+    [[https://github.com/epics-motor/motorMclennan]]<br>
+    </details>
 1. MicroMo support <b>[In progress]</b>
 1. NPoint support <b>[In progress]</b>
 1. Oriel support <b>[In progress]</b>
