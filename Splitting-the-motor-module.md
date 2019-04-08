@@ -57,7 +57,10 @@ Documentation of the general approach to splitting the motor module into a core 
     <br>The stand-alone repo for Oriel support can be found here:<br>
     [[https://github.com/epics-motor/motorOriel]]<br>
     </details>
-1. Micronix support <b>[In progress]</b>
+1. <details><summary>Micronix support <b>[Completed]</b></summary>
+    <br>The stand-alone repo for Micronix support can be found here:<br>
+    [[https://github.com/epics-motor/motorMicronix]]<br>
+    </details>
 1. PiJena support <b>[In progress]</b>
 1. Pi support <b>[In progress]</b>
 1. SmartMotor support <b>[In progress]</b>
