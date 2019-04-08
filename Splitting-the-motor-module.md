@@ -61,7 +61,10 @@ Documentation of the general approach to splitting the motor module into a core 
     <br>The stand-alone repo for Micronix support can be found here:<br>
     [[https://github.com/epics-motor/motorMicronix]]<br>
     </details>
-1. PiJena support <b>[In progress]</b>
+1. <details><summary>PiJena support <b>[Completed]</b></summary>
+    <br>The stand-alone repo for PiJena support can be found here:<br>
+    [[https://github.com/epics-motor/motorPiJena]]<br>
+    </details>
 1. Pi support <b>[In progress]</b>
 1. SmartMotor support <b>[In progress]</b>
 1. Thorlabs support <b>[In progress]</b>
