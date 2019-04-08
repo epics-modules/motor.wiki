@@ -73,7 +73,10 @@ Documentation of the general approach to splitting the motor module into a core 
     <br>The stand-alone repo for SmartMotor support can be found here:<br>
     [[https://github.com/epics-motor/motorSmartMotor]]<br>
     </details>
-1. Thorlabs support <b>[In progress]</b>
+1. <details><summary>Thorlabs support <b>[Completed]</b></summary>
+    <br>The stand-alone repo for Thorlabs support can be found here:<br>
+    [[https://github.com/epics-motor/motorThorLabs]]<br>
+    </details>
 
 # Procedure
 1. Make a dated tag & legacy branch in ``epics-modules/motor``
