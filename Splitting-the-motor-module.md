@@ -69,7 +69,10 @@ Documentation of the general approach to splitting the motor module into a core 
     <br>The stand-alone repo for PI support can be found here:<br>
     [[https://github.com/epics-motor/motorPi]]<br>
     </details>
-1. SmartMotor support <b>[In progress]</b>
+1. <details><summary>SmartMotor support <b>[Completed]</b></summary>
+    <br>The stand-alone repo for SmartMotor support can be found here:<br>
+    [[https://github.com/epics-motor/motorSmartMotor]]<br>
+    </details>
 1. Thorlabs support <b>[In progress]</b>
 
 # Procedure
