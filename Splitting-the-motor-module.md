@@ -77,6 +77,9 @@ Documentation of the general approach to splitting the motor module into a core 
     <br>The stand-alone repo for Thorlabs support can be found here:<br>
     [[https://github.com/epics-motor/motorThorLabs]]<br>
     </details>
+1. ACS support <b>[In progress]</b>
+1. Micos support <b>[In progress]</b>
+1. New Focus support <b>[In progress]</b>
 
 # Procedure
 1. Make a dated tag & legacy branch in ``epics-modules/motor``
