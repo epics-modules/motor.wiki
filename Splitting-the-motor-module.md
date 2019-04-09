@@ -85,7 +85,10 @@ Documentation of the general approach to splitting the motor module into a core 
     <br>The stand-alone repo for Micos support can be found here:<br>
     [[https://github.com/epics-motor/motorMicos]]<br>
     </details>
-1. New Focus support <b>[In progress]</b>
+1. <details><summary>New Focus support <b>[Completed]</b></summary>
+    <br>The stand-alone repo for New Focus support can be found here:<br>
+    [[https://github.com/epics-motor/motorNewFocus]]<br>
+    </details>
 
 # Procedure
 1. Make a dated tag & legacy branch in ``epics-modules/motor``
