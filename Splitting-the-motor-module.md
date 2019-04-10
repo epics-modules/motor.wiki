@@ -97,7 +97,13 @@ Documentation of the general approach to splitting the motor module into a core 
     <br>The stand-alone repo for OmsAsyn support can be found here:<br>
     [[https://github.com/epics-motor/motorOmsAsyn]]<br>
     </details>
-1. Phytron Support <b>[In progress]</b>
+1. <details><summary>Phytron support <b>[Completed]</b></summary>
+    <br>The stand-alone repo for Phytron support can be found here:<br>
+    [[https://github.com/epics-motor/motorPhytron]]<br>
+    </details>
+1. Aerotech Support <b></b>
+1. ScriptMotor Support <b></b>
+1. ACR Support <b></b>
 
 # Procedure
 1. Make a dated tag & legacy branch in ``epics-modules/motor``
