@@ -93,7 +93,10 @@ Documentation of the general approach to splitting the motor module into a core 
     <br>The stand-alone repo for IMS support can be found here:<br>
     [[https://github.com/epics-motor/motorIms]]<br>
     </details>
-1. OmsAsyn Support <b>[In progress]</b>
+1. <details><summary>OmsAsyn support <b>[Completed]</b></summary>
+    <br>The stand-alone repo for OmsAsyn support can be found here:<br>
+    [[https://github.com/epics-motor/motorOmsAsyn]]<br>
+    </details>
 1. Phytron Support <b>[In progress]</b>
 
 # Procedure
