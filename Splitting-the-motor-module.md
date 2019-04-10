@@ -89,6 +89,9 @@ Documentation of the general approach to splitting the motor module into a core 
     <br>The stand-alone repo for New Focus support can be found here:<br>
     [[https://github.com/epics-motor/motorNewFocus]]<br>
     </details>
+1. Ims Support <b>[In progress]</b>
+1. OmsAsyn Support <b>[In progress]</b>
+1. Phytron Support <b>[In progress]</b>
 
 # Procedure
 1. Make a dated tag & legacy branch in ``epics-modules/motor``
