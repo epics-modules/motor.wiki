@@ -113,7 +113,8 @@ Documentation of the general approach to splitting the motor module into a core 
     <br>The stand-alone repo for ACR support can be found here:<br>
     [[https://github.com/epics-motor/motorACR]]<br>
     </details>
-1. ___ Support <b></b>
+1. AMCI Support <b>[In progress]</b>
+1. PIGCS2 Support <b>[In progress]</b>
 
 # Procedure
 1. Make a dated tag & legacy branch in ``epics-modules/motor``
