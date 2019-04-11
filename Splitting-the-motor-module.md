@@ -67,7 +67,7 @@ Documentation of the general approach to splitting the motor module into a core 
     </details>
 1. <details><summary>PI support <b>[Completed]</b></summary>
     <br>The stand-alone repo for PI support can be found here:<br>
-    [[https://github.com/epics-motor/motorPi]]<br>
+    [[https://github.com/epics-motor/motorPI]]<br>
     </details>
 1. <details><summary>SmartMotor support <b>[Completed]</b></summary>
     <br>The stand-alone repo for SmartMotor support can be found here:<br>
