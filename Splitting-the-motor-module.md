@@ -107,7 +107,7 @@ Documentation of the general approach to splitting the motor module into a core 
     </details>
 1. <details><summary>ScriptMotor support <b>[Completed]</b></summary>
     <br>The stand-alone repo for ScriptMotor support can be found here:<br>
-    [[https://github.com/epics-motor/motorAerotech]]<br>
+    [[https://github.com/epics-motor/motorScriptMotor]]<br>
     </details>
 1. ACR Support <b></b>
 
