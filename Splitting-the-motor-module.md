@@ -117,7 +117,12 @@ Documentation of the general approach to splitting the motor module into a core 
     <br>The stand-alone repo for AMCI support can be found here:<br>
     [[https://github.com/epics-motor/motorAMCI]]<br>
     </details>
-1. PIGCS2 Support <b>[In progress]</b>
+1. <details><summary>PI GCS2 support <b>[Completed]</b></summary>
+    <br>The stand-alone repo for PI GCS2 support can be found here:<br>
+    [[https://github.com/epics-motor/motorPIGCS2]]<br>
+    </details>
+1. SmarAct Support <b>[In progress]</b>
+1. Parker Compumotor Support <b>[In progress]</b>
 
 # Procedure
 1. Make a dated tag & legacy branch in ``epics-modules/motor``
