@@ -121,8 +121,16 @@ Documentation of the general approach to splitting the motor module into a core 
     <br>The stand-alone repo for PI GCS2 support can be found here:<br>
     [[https://github.com/epics-motor/motorPIGCS2]]<br>
     </details>
-1. SmarAct Support <b>[In progress]</b>
-1. Parker Compumotor Support <b>[In progress]</b>
+1. <details><summary>SmarAct support <b>[Completed]</b></summary>
+    <br>The stand-alone repo for SmarAct support can be found here:<br>
+    [[https://github.com/epics-motor/motorSmarAct]]<br>
+    </details>
+1. <details><summary>Parker Compumotor support <b>[Completed]</b></summary>
+    <br>The stand-alone repo for Parker Compumotor support can be found here:<br>
+    [[https://github.com/epics-motor/motorPC]]<br>
+    </details>
+1. MXmotor Support <b>[2019-04-15]</b>
+1. MotorSim Support <b>[2019-04-15]</b>
 
 # Procedure
 1. Make a dated tag & legacy branch in ``epics-modules/motor``
