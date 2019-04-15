@@ -129,8 +129,10 @@ Documentation of the general approach to splitting the motor module into a core 
     <br>The stand-alone repo for Parker Compumotor support can be found here:<br>
     [[https://github.com/epics-motor/motorPC]]<br>
     </details>
-1. MXmotor Support <b>[2019-04-15]</b>
-1. MotorSim Support <b>[2019-04-15]</b>
+1. MXmotor Support <b>[In progress]</b>
+1. MotorSim Support <b>[In progress]</b>
+1. Documentation <b></b>
+1. Release prep <b></b>
 
 # Procedure
 1. Make a dated tag & legacy branch in ``epics-modules/motor``
