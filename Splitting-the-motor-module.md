@@ -137,8 +137,8 @@ Documentation of the general approach to splitting the motor module into a core 
     <br>The stand-alone repo for MotorSim support can be found here:<br>
     [[https://github.com/epics-motor/motorMotorSim]]<br>
     </details>
-1. Cleanup <b>[In progress]</b>
-1. Documentation <b>[2019-04-16]</b>
+1. Cleanup <b>[Completed]</b>
+1. Documentation <b>[In progress]</b>
 1. Release prep <b></b>
 
 # Procedure
