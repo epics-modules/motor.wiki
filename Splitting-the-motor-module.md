@@ -109,10 +109,6 @@ Documentation of the general approach to splitting the motor module into a core 
     <br>The stand-alone repo for ScriptMotor support can be found here:<br>
     [[https://github.com/epics-motor/motorScriptMotor]]<br>
     </details>
-1. <details><summary>ACR support <b>[Completed]</b></summary>
-    <br>The stand-alone repo for ACR support can be found here:<br>
-    [[https://github.com/epics-motor/motorACR]]<br>
-    </details>
 1. <details><summary>AMCI support <b>[Completed]</b></summary>
     <br>The stand-alone repo for AMCI support can be found here:<br>
     [[https://github.com/epics-motor/motorAMCI]]<br>
@@ -125,9 +121,9 @@ Documentation of the general approach to splitting the motor module into a core 
     <br>The stand-alone repo for SmarAct support can be found here:<br>
     [[https://github.com/epics-motor/motorSmarAct]]<br>
     </details>
-1. <details><summary>Parker Compumotor support <b>[Completed]</b></summary>
-    <br>The stand-alone repo for Parker Compumotor support can be found here:<br>
-    [[https://github.com/epics-motor/motorPC]]<br>
+1. <details><summary>Parker support <b>[Completed]</b></summary>
+    <br>The stand-alone repo for Parker support can be found here:<br>
+    [[https://github.com/epics-motor/motorParker]]<br>
     </details>
 1. <details><summary>MXmotor support <b>[Completed]</b></summary>
     <br>The stand-alone repo for MXmotor support can be found here:<br>
