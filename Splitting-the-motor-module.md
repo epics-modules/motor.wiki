@@ -135,7 +135,7 @@ Documentation of the general approach to splitting the motor module into a core 
     </details>
 1. Cleanup <b>[Completed]</b>
 1. Documentation <b>[In progress]</b>
-1. Release prep <b></b>
+1. Release prep <b>[In progress]</b>
 
 # Procedure
 1. Make a dated tag & legacy branch in ``epics-modules/motor``
