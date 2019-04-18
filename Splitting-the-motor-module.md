@@ -134,6 +134,7 @@ Documentation of the general approach to splitting the motor module into a core 
     [[https://github.com/epics-motor/motorMotorSim]]<br>
     </details>
 1. Cleanup <b>[Completed]</b>
+1. Driver module releases <b>[Completed]</b>
 1. Documentation <b>[In progress]</b>
 1. Release prep <b>[In progress]</b>
 
