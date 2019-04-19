@@ -135,8 +135,13 @@ Documentation of the general approach to splitting the motor module into a core 
     </details>
 1. Cleanup <b>[Completed]</b>
 1. Driver module releases <b>[Completed]</b>
-1. Documentation <b>[In progress]</b>
-1. Release prep <b>[In progress]</b>
+1. Documentation <b>[Completed]</b>
+1. Release prep <b>[Completed]</b>
+1. Create new release <b>[Completed]</b>
+1. <details><summary>Create new release <b>[Completed]</b></summary>
+    <br>R7-0 of motor can be found here:<br>
+    [[https://github.com/epics-modules/motor/releases/tag/R7-0]]<br>
+    </details>
 
 # Procedure
 1. Make a dated tag & legacy branch in ``epics-modules/motor``
